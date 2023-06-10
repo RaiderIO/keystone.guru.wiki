@@ -123,7 +123,7 @@ Source code available at `Service/CombatLog/Filters/CombatFilter.php::isEnemyCom
 * It's an advanced combat log (and not a special event such as UNIT_DIED or ENVIRONMENTAL_DAMAGE or something)
 * Its suffix is of type "_DAMAGE" or "_CAST_SUCCESS" (see https://wowpedia.fandom.com/wiki/COMBAT_LOG_EVENT)
 * If the source is NOT the enemy itself, disqualify all spells and their periodic damage. They reveal the location of the caster, not the enemy.
-* Ignore all events that are enemy-on-enemy. Certain enemies are attacking one another or buffing one another _while the players are not engaged with them_. If you include them you'll drag in enemies that players never actually engaged.
+* Ignore all events that are enemy-on-enemy or enemy-on-self. Certain enemies are attacking one another or buffing themselves/one another _while the players are not engaged with them_. If you include them you'll drag in enemies that players never actually engaged.
 
 ## Determining if an enemy has died/is defeated
 As soon as `UNIT_DIED` or `UNIT_DESTROYED` event is fired or if an enemy is defeated (by reaching a certain health %age). When such an event is fired, check the following:
