@@ -118,12 +118,7 @@ Source code available at `Service/CombatLog/Filters/CombatFilter.php::hasGeneric
 * There is no accurate sighting yet
 
 ### What is an accurate enemy sighting
-Source code available at `Service/CombatLog/Filters/CombatFilter.php::isEnemyCombatLogEntry()`. An accurate sighting is when we're sure that this enemy was (very close to) a certain location at a certain point in time. Any Advanced Combat Log that the enemy produces would qualify as that reveals their position. But I consider melee hits from players and their pets to count as well. If an event matches the following:
-
-* It's an advanced combat log (and not a special event such as UNIT_DIED or ENVIRONMENTAL_DAMAGE or something)
-* Its suffix is of type "_DAMAGE" or "_CAST_SUCCESS" (see https://wowpedia.fandom.com/wiki/COMBAT_LOG_EVENT)
-* If the source is NOT the enemy itself, disqualify all spells and their periodic damage. They reveal the location of the caster, not the enemy.
-* Ignore all events that are enemy-on-enemy or enemy-on-self. Certain enemies are attacking one another or buffing themselves/one another _while the players are not engaged with them_. If you include them you'll drag in enemies that players never actually engaged.
+Source code available at `Service/CombatLog/Filters/CombatFilter.php::isEnemyCombatLogEntry()`. An accurate sighting is when we're sure that this enemy was (very close to) a certain location at a certain point in time. Any Advanced Combat Log of which the InfoGUID is that of the enemy we're looking for is an accurate sighting. This can be a player casting a successful damaging spell or landing a melee hit. As long as the InfoGUID is the enemy, all its properties also correspond to that enemy. One small caveat is that you must filter out any pets of players as they are also considered Creatures (unit type will be Pet).
 
 ## Determining if an enemy has died/is defeated
 As soon as `UNIT_DIED` or `UNIT_DESTROYED` event is fired or if an enemy is defeated (by reaching a certain health %age). When such an event is fired, check the following:
