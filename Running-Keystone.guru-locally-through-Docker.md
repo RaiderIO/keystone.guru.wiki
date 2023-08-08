@@ -66,3 +66,6 @@ php artisan environment:update local
 Now that everything is set up, point your browser to `http://localhost:8008` and it should work! If not contact me and we'll get it sorted out.
 
 ## Database
+Username and password are in the `.env` file. You can also change them there before the first startup.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/b9b9ed92-519d-4a3a-b165-0dd1581a3b7d)
