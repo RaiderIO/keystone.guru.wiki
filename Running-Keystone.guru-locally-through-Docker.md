@@ -21,6 +21,7 @@ I had to manually pull the images, otherwise I'd get authentication problems. No
 
 # First Startup
 
+## Prepare Docker Compose
 ** The following is written from the top of my head, it may not get you running completely **
 
 From the host machine, start up a terminal (or a Linux Shell directly in the WSL2 container)
@@ -38,18 +39,30 @@ docker-compose up
 docker exec -it keystone.guru-app /bin/bash
 ```
 
+## .env file
+Copy `.env.docker.example` to `.env` and place it in the root of the project. Go over it and see if there's something you may want to fill in. Probably not but still.
+
+## Version file
+You may need to edit the file `version` in the root of the project to contain the current version of Keystone.guru, such as `v6.9.5`. Otherwise it will not be able to find any Javascript/CSS files. It should be done automatically but sometimes it doesn't do it.
+
+## Map tiles
+Finally, you need to place the map tiles in the `public/images/tiles` folder. Contact me to receive the tiles as they're like 15GB big, I cannot just check them in version control (nor should they be there).
+
+## Init Keystone.guru
 From inside the Keystone.guru container, run the following commands to get started:
 ```
 # Install all dependencies 
 composer install
 
+# Generate an encryption key
+php artisan key:generate
+
 # Initialize Keystone.guru, migrate/create the database, seed it with data, set right some permissions in some folders
 php artisan environment:update local
 ```
 
-You may need to edit the file `version` in the root of the project to contain the current version of Keystone.guru, such as `v6.9.5`. Otherwise it will not be able to find any Javascript/CSS files. It should be done automatically but sometimes it doesn't do it.
-
-Finally, you need to place the map tiles in the `public/images/tiles` folder. Contact me to receive the tiles as they're like 15GB big, I cannot just check them in version control (nor should they be there).
-
+# Connecting
+## Site
 Now that everything is set up, point your browser to `http://localhost:8008` and it should work! If not contact me and we'll get it sorted out.
 
+## Database
