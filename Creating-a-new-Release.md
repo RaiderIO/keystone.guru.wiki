@@ -25,19 +25,6 @@ Secondly, a pull request is created from `development` to `master`. This trigger
 ** WARNING ** don't push too quickly after one another until I resolved https://github.com/Wotuu/keystone.guru/issues/1866. Otherwise, multiple pipelines will run at the same time and it'll mess up the environments and require manual fixing. A bit shitty but I know about it now so I work around it, until I get sick of it and solve that ticket.
 
 # Merging the pull request
-When you're confident the changes you've done work, you can merge the pull request to `master`. This will trigger another Github action to deploy to the production site. What exactly happens with a deployment can be found in the `.github/workflows` folder. But in short, this is the set of commands that are executed. Most of which speak for themselves:
+When you're confident the changes you've done work, you can merge the pull request to `master`. This will trigger another Github action to deploy to the production site. For more information on the deployment process see https://github.com/Wotuu/keystone.guru/wiki/Deployment-procedure.
 
-```
-php artisan readonly:enable &&
-php artisan db:backup &&
-php artisan up;
-php artisan down --render="errors::503" --retry 60;
-php artisan environment:updateprepare live && # Removes all hotfixes applied and pulls the git repository. Also installs new npm + composer packages
-php artisan environment:update live && # Runs database migrations, seeders, creates a new Github release, optimizes the site, refreshes cache
-php artisan report:release discord &&
-php artisan report:release reddit;
-php artisan readonly:disable &&
-php artisan up
-```
-
-AFter this is done you'll get a nice Discord popup confirming your release. Then please do double check your work on the actual production site. Also don't ever release right before going to bed, you're risking breaking the site while nobody is around to fix it. Just don't do it. If you messed someone up the special Discord channels will start yelling at you immediately. Try not to stress out and fix the issue :-).
+After this is done you'll get a nice Discord popup confirming your release. Then please do double check your work on the actual production site. Also don't ever release right before going to bed, you're risking breaking the site while nobody is around to fix it. Just don't do it. If you messed someone up the special Discord channels will start yelling at you immediately. Try not to stress out and fix the issue :-).
