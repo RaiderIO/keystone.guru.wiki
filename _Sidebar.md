@@ -4,6 +4,7 @@
   * [Map javascript structure](https://github.com/Wotuu/keystone.guru/wiki/Map-Javascript-structure)
   * [Docker compose](https://github.com/Wotuu/keystone.guru/wiki/Docker-compose)
   * [Mapping versions](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping-(versions))
+  * [Deployment procedure (Github Actions)](https://github.com/Wotuu/keystone.guru/wiki/Deployment-procedure)
   * [Seeders]()
   * [Migrations]()
   * [Localization](https://github.com/Wotuu/keystone.guru/wiki/Managing-localization)
