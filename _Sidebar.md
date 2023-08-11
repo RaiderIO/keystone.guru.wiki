@@ -5,8 +5,8 @@
   * [Docker compose](https://github.com/Wotuu/keystone.guru/wiki/Docker-compose)
   * [Mapping versions](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping-(versions))
   * [Deployment procedure (Github Actions)](https://github.com/Wotuu/keystone.guru/wiki/Deployment-procedure)
-  * [Seeders]()
-  * [Migrations]()
+  * [Seeders](https://github.com/Wotuu/keystone.guru/wiki/Seeders)
+  * [Migrations](https://github.com/Wotuu/keystone.guru/wiki/Database-migrations)
   * [Localization](https://github.com/Wotuu/keystone.guru/wiki/Managing-localization)
   * [Artisan commands]()
 * Maintaining Keystone.guru
