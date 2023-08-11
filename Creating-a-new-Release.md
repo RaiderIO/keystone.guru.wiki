@@ -18,11 +18,16 @@ Fill in the details as you see fit. I don't use semantic versioning for the site
 
 Don't forget to enter a `v` before the release. If you mess it up I will haunt you ;). When you eventually press `Submit`, please `ctrl + click` the button to open it up in a new page, _just in case_. If something errors out (such as the communication with Github) you don't want to have to start all over again writing your release. Ask me how I know. 
 
-When you press the `Submit` button, a few things happen. First, a new ticket is created in the Keystone.guru repository (such as [v6.9.5](https://github.com/Wotuu/keystone.guru/issues/1925)). This automatically mentions tickets inside the release, and it will show on the tickets that you're releasing what release they're for. Pretty handy and well structured.
+When you press the `Submit` button, a few things happen. First, a new ticket is created in the Keystone.guru repository (such as [v6.9.5](https://github.com/Wotuu/keystone.guru/issues/1925)). This automatically mentions tickets inside the release, and it will show on the tickets that you're releasing what release they're for. Pretty handy and well structured. This ticket can also be used to push any changes on that you require while testing your release. If you found a bug you can use that ticket number to commit your changes on.
 
 Secondly, a pull request is created from `development` to `master`. This triggers a Github Action which will deploy your release on https://staging.keystone.guru/. This is a copy of the setup of the production environment and allows you to properly test your changes before you push them live. From then on, as long as the pull request exists, any push you do will re-deploy your code to the staging environment.
 
 ** WARNING ** don't push too quickly after one another until I resolved https://github.com/Wotuu/keystone.guru/issues/1866. Otherwise, multiple pipelines will run at the same time and it'll mess up the environments and require manual fixing. A bit shitty but I know about it now so I work around it, until I get sick of it and solve that ticket.
+
+# Creating a release file
+This used to be an automatic thing, but file permission hell with Docker setup makes this a manual task instead. When you've created a release, a text area with JSON at the bottom appears. You need to take this json and create a new release file manually under `database/seeders/releases/`. You then need to commit and push this file under the new release ticket that was just created on Github.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/8f5f52c9-74c9-4f4d-899e-88b247d871a5)
 
 # Merging the pull request
 When you're confident the changes you've done work, you can merge the pull request to `master`. This will trigger another Github action to deploy to the production site. For more information on the deployment process see https://github.com/Wotuu/keystone.guru/wiki/Deployment-procedure.
