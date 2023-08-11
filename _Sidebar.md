@@ -19,3 +19,4 @@
   * [Creating a new Affix]()
 * Technical debt
   * [Database backup](https://github.com/Wotuu/keystone.guru/wiki/Database-backup)
+  * [Deployment procedure](https://github.com/Wotuu/keystone.guru/wiki/PHP-Deployer)
