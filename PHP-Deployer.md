@@ -1,0 +1,1 @@
+I want to use PHP Deployer to do deployments instead of firing random shell commands to update the server. PHP Deployer allows me to properly checkout a tag, run composer install/npm install in a separate directory and flip a symlink when everything's okay. This is something we should strongly consider doing when setting up a new server to run Keystone.guru on.
