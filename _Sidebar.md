@@ -18,3 +18,4 @@
   * [Creating new NPC Portrait icons](https://github.com/Wotuu/keystone.guru/wiki/Creating-new-NPC-portraits)
   * [Creating a new Affix]()
 * Technical debt
+  * [Database backup](https://github.com/Wotuu/keystone.guru/wiki/Database-backup)
