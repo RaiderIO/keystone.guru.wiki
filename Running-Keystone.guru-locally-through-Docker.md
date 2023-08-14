@@ -45,6 +45,9 @@ Copy `.env.docker.example` to `.env` and place it in the root of the project. Go
 ## Version file
 You may need to edit the file `version` in the root of the project to contain the current version of Keystone.guru, such as `v6.9.5`. Otherwise it will not be able to find any Javascript/CSS files. It should be done automatically but sometimes it doesn't do it.
 
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/cdf8fa85-9d25-4acd-b42a-b1f37851e08d)
+
+
 ## Map tiles
 Finally, you need to place the map tiles in the `public/images/tiles` folder. Contact me to receive the tiles as they're like 15GB big, I cannot just check them in version control (nor should they be there).
 
