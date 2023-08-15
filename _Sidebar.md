@@ -18,6 +18,7 @@
   * [Creating new NPC Portrait icons](https://github.com/Wotuu/keystone.guru/wiki/Creating-new-NPC-portraits)
   * [Creating a new Affix]()
   * [Creating mapping for a new Dungeon](https://github.com/Wotuu/keystone.guru/wiki/Creating-mapping-for-a-new-Dungeon)
+  * [Editing an existing mapping (through MDT)](https://github.com/Wotuu/keystone.guru/wiki/Editing-an-existing-mapping-(through-MDT))
 * Technical debt
   * [Database backup](https://github.com/Wotuu/keystone.guru/wiki/Database-backup)
   * [Deployment procedure](https://github.com/Wotuu/keystone.guru/wiki/PHP-Deployer)
