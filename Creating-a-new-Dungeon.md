@@ -8,3 +8,7 @@ Blizzard likes to add new dungeons, thankfully. Keeps the game fresh. Keystone.g
 * Import NPCs
 * [Create a new mapping version and populate it with enemies etc.](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping-(versions))
 * Create various dungeon graphics
+
+# Create Floors
+
+# Create Floor Connections
