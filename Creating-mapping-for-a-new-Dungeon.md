@@ -86,6 +86,19 @@ You can always verify that an enemy is added to a pack by hoving over the enemy 
 ![image](https://github.com/Wotuu/keystone.guru/assets/811809/58552e92-1425-412b-a4f2-c27e526440aa)
 
 # Adding enemy patrols (and coupling enemies to patrols)
+Similar to adding new packs, click the "Patrol" button on the left sidebar. This will allow you to draw a patrol route. You should always try to make a complete circle with patrols, even if an enemy patrols up and down the same hallway.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/c472d1c8-8a69-423f-87de-abcd6493cf76)
+
+After creating your patrol, you can click on the patrol itself to edit it. Then, select `Select enemies`. This will allow you to (surprise) select enemies to attach to the patrol:
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/e240643c-2e38-49ce-8c2c-4c67dd10d4e3)
+
+Enemy attaching mode: 
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/a5710992-4e01-496b-b98a-2df6d328305c)
+
+If you select an enemy part of a pack, it will attach the patrol to all enemies in said pack. I see that there's no cancel snackbar, but you can always press `Escape` to exit this mode. Or when in doubt, F5 always works.
 
 # Adding new floors
 
