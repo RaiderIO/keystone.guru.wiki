@@ -5,5 +5,6 @@ Blizzard likes to add new dungeons, thankfully. Keeps the game fresh. Keystone.g
 * Add dungeon to Dungeon.php
 * [Add localization text to resources/lang/{locale}/dungeons.php](https://github.com/Wotuu/keystone.guru/wiki/Managing-localization)
 * Add dungeon to https://mapping.keystone.guru/
+* Import NPCs
 * [Create a new mapping version and populate it with enemies etc.](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping-(versions))
 * Create various dungeon graphics
