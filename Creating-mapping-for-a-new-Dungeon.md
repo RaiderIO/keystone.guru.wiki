@@ -52,7 +52,25 @@ Sometimes there were exceptions for enemies where they didn't give the same enem
 Same as above, but then for Teeming. Not sure if I ever used this.
 
 ## Advanced options
+### Dungeon difficulty
+Used to differentiate between 10-man and 25-man versions of legacy raids. Used in Ulduar for now but pretty sure it'll be used for all WotLK-raids.
 
+### Seasonal type
+This allows you to mark an enemy with a seasonal "affliction" or affix such as Inspiring.
+
+### Seasonal index
+Certain seasonal affixes had iterations where there'd be for example 3 different presets of enemies. Take Awakened for example, the Awakened bosses were on a separate rotational cycle. You can mark an enemy with a seasonal index if you want them to show up for rotation 1, 2, 3, etc. This is also related to a Season's `presets` column. Entering a number higher than the `presets` count is going to render it always invisible. 
+
+### Required
+This functionality is broken (see https://github.com/Wotuu/keystone.guru/issues/594) and I've kept it that way for a while. It was created for for example Kings' Rest where you had certain enemies that you MUST kill before you could continue with your route. You can mark enemies as `required` and the mapping would not allow you to publish a route unless you actually went and killed those enemies. It'd also show a warning if you didn't kill all `required` enemies yet.
+
+For now I decided it was too confusing/limiting so I've kept it broken. But I may fix it later and re-enable it.
+
+### Skippable
+Very important feature which allows Live Sessions to work. If an enemy can be skipped by walking past it *without Shroud/invisibility* it should be marked as `skippable`. That way the Live Sessions feature knows that this enemy may be skipped if the user accidentally overpulled enemies earlier in the route, in order to still reach 100% trash and not go 10% over.
+
+### Kill priority
+Used for auto route generation tweaking. It will consider enemies with a higher priority over enemies with a lower priority when searching for enemies to match to an NPC + location in the combat log. Note, there's still an issue in the implementation: https://github.com/Wotuu/keystone.guru/issues/1958.
 
 # Adding enemy packs (groups)
 
