@@ -101,9 +101,25 @@ Enemy attaching mode:
 If you select an enemy part of a pack, it will attach the patrol to all enemies in said pack. I see that there's no cancel snackbar, but you can always press `Escape` to exit this mode. Or when in doubt, F5 always works.
 
 # Adding new floors
+Click the "Floor" button on the left sidebar. Place the floor switcher where you want to. Then click the floor switcher and select the target floor. The floor switcher should update its icon to reflect the direction of the new floor.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/277f8822-0d6c-42e1-b113-0c447a1557cc)
+
+> [!NOTE]
+> If the icon remains a question mark, you need to [configure floor connections](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Dungeon#create-floor-connections) first.
 
 # Adding mountable areas
+Click the "Mountable area" button on the left sidebar. Place the mountable area as you would an enemy pack. This mountable area is used for generating SimulationCraft strings with more accuracy. You can adjust the mountable area's speed as well. For speed references, see `config/keystoneguru.php:character` or https://wowpedia.fandom.com/wiki/Movement.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/1aceea33-4a25-4d1b-bdf5-24d018e5c73d)
 
 # Editing map elements
+Click the "Edit" button in the left sidebar. This converts the map into Edit mode and allows you to drag any element around, add polygons to patrols/packs etc. When you're done, hit `Save` and your changes will be committed.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/c820df01-38e3-4f27-8d1d-cc71e978ba92)
+
+> [!NOTE]
+> Drag enemies slowly - after an update of some Leaflet plugin, dragging enemies around quickly causes your cursor to lose the enemy you're dragging. It hasn't been that big of an issue for me to fix it yet but it's not you if you encounter this.
 
 # Deleting map elements
+Similar to editing map elements, click the "Delete" button in the left sidebar. Then proceed to click on map elements you want to remove. You can also delete patrols and enemy packs by clicking on them. When you're done, hit `Save` and your changes will be committed.
