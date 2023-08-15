@@ -20,7 +20,7 @@ You have to register a new Keystone.guru account on that subdomain (since it use
 > If you edit the mapping on any other location of Keystone.guru (such as the main site or https://staging.keystone.guru/) the mapping will be lost eventually and will not be retrievable. 
 
 # Adding new enemies
-From the sidebar on the left, select "Enemy". Your mouse cursor will change to an enemy which you can place on the map anywhere you want. Left click to place the enemy:
+From the sidebar on the left, select "Enemy" (or use hotkey `3`). Your mouse cursor will change to an enemy which you can place on the map anywhere you want. Left click to place the enemy:
 
 ![image](https://github.com/Wotuu/keystone.guru/assets/811809/51966714-db64-48e3-96d0-b8a64d1e809c)
 
@@ -73,6 +73,17 @@ Very important feature which allows Live Sessions to work. If an enemy can be sk
 Used for auto route generation tweaking. It will consider enemies with a higher priority over enemies with a lower priority when searching for enemies to match to an NPC + location in the combat log. Note, there's still an issue in the implementation: https://github.com/Wotuu/keystone.guru/issues/1958.
 
 # Adding enemy packs (groups)
+From the sidebar on the left, select "Enemy pack" (or use hotkey `2`). From that point on, clicking will allow you to draw a polygon by hand. Any enemies captured in the polygon will be marked as part of this enemy pack.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/e43a0583-a3b6-4e96-b68b-41a5f78efe88)
+
+Creating a new enemy into your polygon will highlight the polygon to indicate that the enemy will be added to the pack.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/f8b8a7f1-ff1b-4c8d-b595-302746d8c412)
+
+You can always verify that an enemy is added to a pack by hoving over the enemy and viewing the `Pack` property:
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/58552e92-1425-412b-a4f2-c27e526440aa)
 
 # Adding enemy patrols (and coupling enemies to patrols)
 
