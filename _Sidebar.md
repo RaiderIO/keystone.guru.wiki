@@ -17,6 +17,7 @@
   * [Creating new map tiles](https://github.com/Wotuu/keystone.guru/wiki/Creating-map-tiles-for-a-new-dungeon)
   * [Creating new NPC Portrait icons](https://github.com/Wotuu/keystone.guru/wiki/Creating-new-NPC-portraits)
   * [Creating a new Affix]()
+  * [Creating mapping for a new Dungeon](https://github.com/Wotuu/keystone.guru/wiki/Creating-mapping-for-a-new-Dungeon)
 * Technical debt
   * [Database backup](https://github.com/Wotuu/keystone.guru/wiki/Database-backup)
   * [Deployment procedure](https://github.com/Wotuu/keystone.guru/wiki/PHP-Deployer)
