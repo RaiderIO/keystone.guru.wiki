@@ -12,8 +12,47 @@
 > To re-iterate, you only need these instructions if you're creating a new dungeon mapping from SCRATCH.
 
 # Mapping editing fundamentals
+If you're editing the mapping you **must** do so in the special mapping environment found at https://mapping.keystone.guru/. Any mapping changes you make will be tracked and an [automatic pull request will be created](https://github.com/Wotuu/keystone.guru/pull/1953) to offer your mapping changes for review in the Github repository of Keystone.guru.
+
+You have to register a new Keystone.guru account on that subdomain (since it uses a completely separate database) and be made an admin before you have access to all relevant admin tools.
+
+> [!NOTE]  
+> If you edit the mapping on any other location of Keystone.guru (such as the main site or https://staging.keystone.guru/) the mapping will be lost eventually and will not be retrievable. 
 
 # Adding new enemies
+From the sidebar on the left, select "Enemy". Your mouse cursor will change to an enemy which you can place on the map anywhere you want. Left click to place the enemy:
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/51966714-db64-48e3-96d0-b8a64d1e809c)
+
+Once you've placed the enemy, you can edit it by click on it. A popup shows up.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/8c6d7579-0d55-44a4-bbb1-018f2a27a45e)
+
+* You must select the NPC that this enemy is.
+* Most other options you don't need to touch for _most_ enemies.
+
+## Options
+### Faction
+You can align an enemy with a certain faction. They will then only show up in the mapping when the route has a matching faction. This was used to fix Siege of Boralus which had a different mapping based on the faction of the player. Horde enemies were marked as "Alliance" and vice versa. That way if you were Alliance you had the Horde enemies show up.
+
+### NPC
+Select an NPC that this enemy represents from the list. There's certain enemies which are available throughout all dungeons (think seasonal enemies). If you want to edit health values of NPCs you have to visit the page for that specific NPC and edit it there.
+
+### MDT ID
+This is important since all enemies are tied to a pull by a combination of NPC ID + MDT ID. That is how routes can be made consistent when cycling through mapping versions (when there's an update to the mapping). Generally, the first enemy placed has MDT ID 1. Second enemy 2, etc. The IDs are NOT 0 based (because Lua). Usually you do not have to edit this number yourself but sometimes you do.
+
+## Legacy options
+### Teeming
+Mark an enemy as Teeming or not. No longer used since Teeming has been removed.
+
+### Enemy forces override
+Sometimes there were exceptions for enemies where they didn't give the same enemy forces as their NPC would give them. This allows you to override the enemy forces for this specific enemy only. I have not used it in a long time so it's moved under Legacy.
+
+### Enemy forces override (teeming)
+Same as above, but then for Teeming. Not sure if I ever used this.
+
+## Advanced options
+
 
 # Adding enemy packs (groups)
 
