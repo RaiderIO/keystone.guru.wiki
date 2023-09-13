@@ -14,9 +14,29 @@ This way if you want to regenerate the tiles you at least know the dungeon in th
 
 ![image](https://github.com/Wotuu/keystone.guru/assets/811809/9423f915-4cfd-4861-ba89-f769361b655c)
 
+# Running MapTileGenerator (Java)
+The private repository can be found at https://github.com/Wotuu/keystone.guru.maptilegenerator. Clone it to your machine and open it up with Intellij Idea Community Edition.
 
-# Running MapTileGenerator
+The tool is very much not made with the intention of anyone else using it so bear with me. The tool will do the following:
+
+* Take the .blp files you just extracted
+* Stitch them together in a single map file
+* Cut the resulting map file to get rid of additional pixels on the right/bottom
+* .. manual step in upscaling the cut images
+* Take the upscaled image and split it up into 5 different zoom levels
+* Compress the resulting images to produce the final result
+
+
+The only file you should need to touch is `src/wowmapstitch/WoWMapStitch.java`. Open it up to find instructions in the file. At the top are a bunch of constants that you're probably going to have to change for it to be able to find your tiles. You also need `pngquant` and `BLP2PNG` which are attached below.
+
+[MapStitchTools.zip](https://github.com/Wotuu/keystone.guru/files/12596732/MapStitchTools.zip)
 
 # Upscaling generated tiles
+You can use various tools for this, but I use https://www.topazlabs.com/gigapixel-ai for this task. Navigate to your working directory (specified above) and search for `cut_*.png` to find all cut files.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/8a7f0d67-a736-49f1-b2ee-55e83b430499)
+
+Take these files and have Gigapixel AI upscale them. Have it place the upscaled file in the directory that it found the original file in.
 
 # Running MapTileGenerator v2 (Electric Boogaloo)
+Now, comment Step 1 code and uncomment Step 3 code and let it run. You may need to change the `ImageSplitter` constructor depending on your wishes and the suffix that your software added to the resulting files. It'll take a while to complete but in the end you will have a dir in your working dir called `output` which contains a `tiles_compressed` folder. These are the resulting tiles which Keystone.guru can use and render maps on.
