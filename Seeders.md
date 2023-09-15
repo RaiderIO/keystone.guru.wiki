@@ -64,3 +64,6 @@ class MappingVersionRelationMapping extends RelationMapping
 ```
 
 This simple mapping just tells us that the `mapping_versions.json` should map to a `MappingVersion` and while parsing, use the attribute parser `TimestampAttributeParser` to properly convert timestamps back into something the database understands. Things like the `DungeonRouteRelationMapping` are more complex since storing a full route to disk requires a lot of relationships to be saved and loaded again.
+
+## LaratrustSeeder
+This seeder is ran ONCE when you're setting up your local environment (or any new environment). It will generate new default users such as the admin user. I don't use this permission system much at all but it's required to be ran once. Do NOT run this seeder against production. There's guards against it but if you bypass them it will DROP THE USERS TABLE. Which will obviously be problematic. So do not do this please.
