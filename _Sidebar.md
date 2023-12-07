@@ -13,6 +13,7 @@
   * [Creating a new Release](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Release)
   * [Creating a new Expansion](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Expansion)
   * [Creating a new Season](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Season)
+  * [Creating a new Affix](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Affix)
   * [Creating a new Dungeon](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Dungeon)
   * [Creating new map tiles](https://github.com/Wotuu/keystone.guru/wiki/Creating-map-tiles-for-a-new-dungeon)
   * [Creating new NPC Portrait icons](https://github.com/Wotuu/keystone.guru/wiki/Creating-new-NPC-portraits)
