@@ -2,7 +2,7 @@
 Whenever a new expansion is announced, it needs to be added to Keystone.guru. There's a few things that need happening for this in order to make everything work. It's not a lot, let's get right to it.
 
 ## Adding a new Expansion in the seeder
-The [seeders](https://github.com/Wotuu/keystone.guru/wiki/Seeders) contain all the static data for Keystone.guru. This is the data that does not change during the runtime of the site - things that users cannot edit. They will only change whenever the site is updated and as such can be cached heavily. Expansions is one of these things. 
+The [seeders](https://github.com/Wotuu/keystone.guru/wiki/Seeders) contain all the static data for Keystone.guru. This is the data that does not change during the runtime of the site - things that users cannot edit. They will only change whenever the site is updated and as such can be cached heavily. Expansions are one of these things. 
 
 In folder `database/seeders/ExpansionsSeeder.php` exists a list of Expansions that currently exist in the platform. Simply add your new expansion here just like the other expansions are added. You will need to add your [translation key](https://github.com/Wotuu/keystone.guru/wiki/Managing-localization) for this expansion in the file `resources/lang/en-US/expansions.php`.
 
