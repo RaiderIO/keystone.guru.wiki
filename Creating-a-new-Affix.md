@@ -16,6 +16,33 @@ I don't quite like what's going on here, but it happens. In `app/Service/Expansi
 
 This will probably be refactored in the future and removed.
 
-## Adding Affix-specific code to the backend
+## Adding the new affix to the map Javascript
+In file `resources/assets/js/custom/constants.js` I keep a list of .. constants, which are used across the map Javascript. One of these things is a list of Affixes such as `const AFFIX_INCORPOREAL = 'Incorporeal';`. Add your new affix there so that you can check in the next session if your current route has a certain affix and execute code to support it.
 
 ## Adding Affix-specific code to the map
+This is used more often. If you haven't, check out [how the map Javascript works](https://github.com/Wotuu/keystone.guru/wiki/Map-Javascript-structure) first. As you know, the `MapContext` is the data layer of the map. It can be of multiple types, depending on what we're currently using the map for. Be it editing the mapping, or viewing a route.
+
+**Only when you view a route, do you actually have affixes that you can check.** This means that if you try to do it in the context of editing a `MappingVersion` the function will always return `true`. To check if the current map/route has an affix:
+
+```
+let mapContext = getState().getMapContext();
+if (mapContext instanceof MapContextDungeonRoute) {
+    let hasFortified = mapContext.hasAffix(AFFIX_FORTIFIED);
+}
+```
+
+Based on that you can make the map do things when just the Fortified affix is available. This type of structure is used pretty extensively across the map Javascript. You always want to be checking if a certain affix applies to the current map or not. That way when a certain affix is not around you simply don't do anything with it. For example, if enemies are marked as Inspiring, you want to highlight said enemies _when the route has an Inspiring affix selected_. If the route does not it only produces more noise so it's best to hide the visuals then.
+
+## Adding Affix-specific code to the backend
+If there's some specific code for the backend required for a certain affix, you can check this using the following:
+
+```
+if( $affixGroup->hasAffix(Affix::AFFIX_PRIDEFUL) ) {
+    ...
+}
+
+```
+
+All routes are assigned at least one affix group (`$dungeonRoute->affixes` (see, it's confusing already since this IS the list of AffixGroups)), so you can iterate over those groups to see if a route has a certain affix. I haven't needed this yet but if you do, create a helper function for it (like `->hasAffix(..)` above here).
+
+Seasons are assigned these same AffixGroups so you can apply the same logic there.
