@@ -1,0 +1,1 @@
+# Seasonal indexes and types
