@@ -2,7 +2,7 @@
   * [Project structure](https://github.com/Wotuu/keystone.guru/wiki/Project-structure)
   * [Laravel](https://github.com/Wotuu/keystone.guru/wiki/Laravel)
   * [Map javascript structure](https://github.com/Wotuu/keystone.guru/wiki/Map-Javascript-structure)
-    * [Seasonal indexes](https://github.com/Wotuu/keystone.guru/wiki/Seasonal-indexes)
+    * [Seasonal indexes and types](https://github.com/Wotuu/keystone.guru/wiki/Seasonal-indexes-and-types)
   * [Running Keystone.guru locally](https://github.com/Wotuu/keystone.guru/wiki/Running-Keystone.guru-locally-through-Docker)
   * [Mapping versions](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping-(versions))
   * [Deployment procedure (Github Actions)](https://github.com/Wotuu/keystone.guru/wiki/Deployment-procedure)
