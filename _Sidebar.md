@@ -10,6 +10,8 @@
   * [Migrations](https://github.com/Wotuu/keystone.guru/wiki/Database-migrations)
   * [Localization](https://github.com/Wotuu/keystone.guru/wiki/Managing-localization)
   * [Artisan commands]()
+  * [Managing dungeon mapping](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping)
+  * [Mapping versions](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping-(versions))
 * Maintaining Keystone.guru
   * [Creating a new Release](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Release)
   * [Creating a new Expansion](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Expansion)
