@@ -19,4 +19,7 @@ Assuming MDT has added the new expansion to its files, open the file `app/Logic/
 
 Fill in `const EXPANSION_NAME_MAPPING = [..]` and `const DUNGEON_NAME_MAPPING = [..]` as appropriate.
 
+## Adding graphics (optional)
+You can customize the background that you see when you visit for example https://keystone.guru/routes/shadowlands. To do this, in `resources/assets/dungeons/<expansion>` simply add a file called `wallpaper.jpg` and it will be used as a background. I recommend a 1080p .jpg image, but you can make it smaller if you're concerned about bandwidth. Idk I just like to have things high enough resolution. I hate being able to count pixels 😄 .
+
 You're now done with adding the new expansion. Don't forget to [add new seasons](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Season) for this expansion!
