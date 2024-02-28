@@ -12,6 +12,8 @@
   * [Artisan commands]()
   * [Managing dungeon mapping](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping)
   * [Mapping versions](https://github.com/Wotuu/keystone.guru/wiki/Managing-dungeon-mapping-(versions))
+* Maintaining the server
+  * [Adding a new PHP version](https://github.com/Wotuu/keystone.guru/wiki/Installing-new-PHP-version)
 * Maintaining Keystone.guru
   * [Creating a new Release](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Release)
   * [Creating a new Expansion](https://github.com/Wotuu/keystone.guru/wiki/Creating-a-new-Expansion)
