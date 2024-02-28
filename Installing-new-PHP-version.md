@@ -5,6 +5,8 @@ apt-get install php8.2 php8.2-fpm php8.2-cli -y
 /usr/bin/php8.2 -v
 apt-get install php8.2-xml
 apt-get install php8.2-imagick
+apt-get install php8.2-curl
+apt-get install php8.2-zip
 ```
 
 Install LUA for the new PHP version.
