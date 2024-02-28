@@ -8,6 +8,7 @@ apt-get install php8.2-imagick
 apt-get install php8.2-curl
 apt-get install php8.2-zip
 apt-get install php8.2-mysql
+apt-get install php8.2-mbstring
 ```
 
 Install LUA for the new PHP version.
