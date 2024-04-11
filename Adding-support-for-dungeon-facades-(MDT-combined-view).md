@@ -51,3 +51,44 @@ Now how to place the Floor Unions properly? The first course of action is findin
 
 Now that we know the center, we can already place the Floor Union at the correct position in the mapping.
 
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/fed40136-514a-4ed7-90a5-bd10b51a35ee)
+
+Now we need to figure out what size and rotation we need to give this Floor Union. We go back to Gimp and try to overlay the floor as precise as possible. First, we match the center of the image to the same location of the center of that floor on the facade. When moving there's a handy little dot which shows the center of the image you're dragging. I also reduced the transparancy to 60% so I can see the facade as a backdrop and match the centers up. I've highlighted it with red here.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/4f7f2717-d222-4f79-89b3-b9710f84a3e4)
+
+Then, I scale/rotate the image. If there's a rotation I do that first, but sometimes there's no rotation so you just have to scale. In this case there's a subtle scaling, the flower with water around it is not centered, while on the facade it is. So I just rotate the image until it does match up. I ended up with a 5 degree rotation.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/cd67b438-b206-444a-8cac-01555242b388)
+
+Then, we scale up the image until it matches up exactly. You may need to adjust the rotation or slightly move the image still until it matches up for 99%. You don't need to keep track of the scaling factor nor the exact rotation. You can measure the rotation with the Measure tool. I ended up with a 6.88 degree rotation, so we'll just round that up to 7 (the rotation in Floor Unions does support fractions though).
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/111a8b5f-22fd-4119-b3f8-ecf6d4b886db)
+
+Now, we can go back to our mapping and size up/rotate our Floor Union. I just punch in some numbers and save, see where it ends up:
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/00e3afe3-850a-473b-8b16-ac560028b9a2)
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/5e072f4a-3680-4193-a507-0bd3a05adec2)
+
+Now I have to make sure that the scale aligns with what Gimp tells me. For this I use references on the map. These references must match up with the Floor Union size:
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/a888bdb6-6d4c-4bfb-becd-91f3373e7ed0)
+
+I had to move the Floor Union left ever so slightly, and I ended up with a size of 260 (good first guess). Now this Floor Union is configured.
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/667b8c26-3d2c-4e35-80e8-4add0fad3c38)
+
+Finally, we need to couple the Floor Union to the Floor Union Area:
+
+![image](https://github.com/Wotuu/keystone.guru/assets/811809/ab051562-01bb-4b3e-9071-65866d63cd06)
+
+And now we're all set! Repeat this process for each floor on the dungeon/facade and when you import the MDT mapping everything will be translated for you and you don't need to worry about any of it anymore.
+
+
+
+
+
+
+
+
+
