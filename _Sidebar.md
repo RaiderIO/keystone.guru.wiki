@@ -25,6 +25,7 @@
   * [Creating a new Affix]()
   * [Creating mapping for a new Dungeon](https://github.com/Wotuu/keystone.guru/wiki/Creating-mapping-for-a-new-Dungeon)
   * [Editing an existing mapping (through MDT)](https://github.com/Wotuu/keystone.guru/wiki/Editing-an-existing-mapping-(through-MDT))
+  * [Adding support for dungeon facades](https://github.com/Wotuu/keystone.guru/wiki/Adding-support-for-dungeon-facades-(MDT-combined-view))
 * Technical debt
   * [Database backup](https://github.com/Wotuu/keystone.guru/wiki/Database-backup)
   * [Deployment procedure](https://github.com/Wotuu/keystone.guru/wiki/PHP-Deployer)
