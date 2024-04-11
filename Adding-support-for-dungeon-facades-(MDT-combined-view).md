@@ -13,13 +13,18 @@ This is all the info I have. Meaning, I have a single floor with enemies spread 
 ## Floor Unions
 In order to tackle this problem, I have created a new element called a Floor Union. On the facade view you can add this Floor Union as a way of saying "this is how the original floor is projected on the facade view". You can place the Floor Union where you want, then size it up properly and rotate it how you want. Then, when it's time to translate an MDT position to a Keystone.guru position (migrate it to the proper floor) it will look at these Floor Unions and then determine which floor it should go into. Since this may still be a bit vague, here's overlaid images from the Halls of Infusion to demonstrate this:
 
-![hallsofinfusion_GP](https://github.com/Wotuu/keystone.guru/assets/811809/6eb2dd8e-dee8-4250-ab2b-14d57caabe29)
-"Plain MDT combined view"
+<figure>
+  <img
+  src="https://github.com/Wotuu/keystone.guru/assets/811809/6eb2dd8e-dee8-4250-ab2b-14d57caabe29"
+  alt="The beautiful MDN logo.">
+  <figcaption>Plain MDT combined view</figcaption>
+</figure>
+
 
 ![image](https://github.com/Wotuu/keystone.guru/assets/811809/f3563fe6-3e39-4ce6-9182-5f27f117a3c7)
-"Second floor overlaid on top of the MDT combined view"
+Second floor overlaid on top of the MDT combined view
 
 ![image](https://github.com/Wotuu/keystone.guru/assets/811809/0c3d84a2-2209-4a77-a889-7fa4365e4ff4)
-"Floor Unions & Floor Union Areas in the mapping"
+Floor Unions & Floor Union Areas in the mapping
 
 ## Floor Union Areas
