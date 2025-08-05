@@ -14,13 +14,13 @@ This is again all handled in the `config/language.php`. A route is defined there
 # Crowdin integration
 Crowdin is a platform for **Crowd In**ternationalization. It allows you to publish your translation strings/keys and have them be translated by the public, machines or professionals. Keystone.guru has an integration with Crowdin, but it comes with a manual. This manual.
 
-** Order of operations
+## Order of operations
 WARNING: this order of operations is logical, from source to Crowdin and back, but when working with Crowdin you want to ALWAYS pull changes first, otherwise you will lose translations done by volunteers in Crowdin!
 
-** Implementation
+## Implementation
 Keystone.guru requires a package called `lukasss93/laravel-larex`. This package provides a way for Laravel to interface with a single `localizations.csv` file and vice versa. Then, another package called `lukasss93/laravel-larex-crowdin` provides integrations to upload this `localizations.csv` to Crowdin and vice versa. This distinction is very important to know.
 
-** Writing localizations.csv after making changes to Laravel translations
+## Writing localizations.csv after making changes to Laravel translations
 The Artisan commands provided by `laravel-larex` are nice, but a few of them are needed to produce a `localizations.csv` that we can work with. In order for this file to be generated properly, I have created a new artisan command which you can call as follows:
 
 ```bash
@@ -34,14 +34,14 @@ This will do the following:
 * Move `en` to the first column, since that is the source language (for some reason `de` is the first one, probably because alphabet)
 * Removes `zh_TW` and `ho_HO` because Crowdin doesn't recognize Taiwanese, and the Hodor language because.. well, it's just Hodor anyway 😄
 
-** Uploading localizations.csv to Crowdin
+## Uploading localizations.csv to Crowdin
 Now that the `localizations.csv` is written to disk we need to upload it to Crowdin properly. You can do that as follows:
 
 `php artisan larex:export crowdin`
 
 This will take the `localizations.csv` and uploads the contents to Crowdin.
 
-** Downloading localizations.csv from Crowdin
+## Downloading localizations.csv from Crowdin
 People have done translations for you and you want to include them in Keystone.guru. You can do that with the following command:
 
 ```bash
