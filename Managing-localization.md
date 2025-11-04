@@ -15,7 +15,7 @@ This is again all handled in the `config/language.php`. A route is defined there
 Crowdin is a platform for **Crowd In**ternationalization. It allows you to publish your translation strings/keys and have them be translated by the public, machines or professionals. Keystone.guru has an integration with Crowdin, but it comes with a manual. This manual.
 
 ## Order of operations
-WARNING: this order of operations is logical, from source to Crowdin and back, but when working with Crowdin you want to ALWAYS pull changes first, otherwise you will lose translations done by volunteers in Crowdin!
+WARNING: this order of operations is logical, from source to Crowdin and back, but when working with Crowdin you want to ALWAYS pull changes first, otherwise you will lose translations done by volunteers in Crowdin! See section `Exporting localizations.csv into Laravel`
 
 ## Implementation
 Keystone.guru requires a package called `lukasss93/laravel-larex`. This package provides a way for Laravel to interface with a single `localizations.csv` file and vice versa. Then, another package called `lukasss93/laravel-larex-crowdin` provides integrations to upload this `localizations.csv` to Crowdin and vice versa. This distinction is very important to know.
@@ -37,7 +37,9 @@ This will do the following:
 ## Uploading localizations.csv to Crowdin
 Now that the `localizations.csv` is written to disk we need to upload it to Crowdin properly. You can do that as follows:
 
-`php artisan larex:export crowdin`
+```bash
+php artisan larex:export crowdin
+```
 
 This will take the `localizations.csv` and uploads the contents to Crowdin.
 
@@ -50,11 +52,11 @@ rm -f lang/localization.csv && php artisan larex:import crowdin
 
 You can also use `php artisan larex:write-ksg-from-crowdin` but you won't see the progress. The end result will be a new `localizations.csv` which you can then import into the Laravel translations
 
-** Importing localizations.csv into Laravel
-You can use the regular Larex commands for this:
+## Exporting localizations.csv into Laravel
+I created a new command which you can use for this:
 
 ```bash
-php artisan larex:import laravel
+php artisan larex:read-ksg
 ```
 
-This will apply `localizations.csv` to the Laravel translations, allowing you to use the crowd-sourced translations. Yay!
+It will ensure `localization.csv` exists, if not, throws an error. It will then ensure that the headers are Laravel-compatible. Finally, this will apply `localizations.csv` to the Laravel translations, allowing you to use the crowd-sourced translations. Yay!
