@@ -80,7 +80,7 @@ I tried to analyse some text through various models: `gpt-4.1-nano`, `gpt-4.1-mi
 Costs wise, I charged my account with $10 and I managed to translate ALL of Keystone.guru into 10 languages, and not run out of credits. So spending some more money on using the best model was an easy choice. 
 
 ## Translating new keys
-At the time of writing, you cannot say "just translate new keys" but I will soon add support for that in `laravel-auto-translation`. Right now, what you need to run is the following:
+I added support in `laravel-auto-translation` for this when you use language folders instead of language .json files. You can add new keys to `en_US`, and only the keys missing in the target locale will be translated. Right now, what you need to run is the following:
 
 ```bash
 php artisan translate:scan --exclude-files=datatables,dungeons,npcs,spells,view_admin,validation
@@ -92,4 +92,4 @@ This will create a file called `lang/texts_to_translate.json`. Any subsequent re
 php artisan translate:ksg pt_BR openai
 ```
 
-This command will look into `lang/texts_to_translate.json` and translate all keys to Portugese (Brasilian).
+This command will look into `lang/texts_to_translate.json` and translate all keys that are not empty in Portugese (Brasilian). Any empty keys in the target language will be translated (we do not want to re-translate keys, since that's pointless, costs time and money). If you want to re-translate something, empty out the translated string.
