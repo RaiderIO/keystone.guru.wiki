@@ -60,3 +60,36 @@ php artisan larex:read-ksg
 ```
 
 It will ensure `localization.csv` exists, if not, throws an error. It will then ensure that the headers are Laravel-compatible. Finally, this will apply `localizations.csv` to the Laravel translations, allowing you to use the crowd-sourced translations. Yay!
+
+# Translating new strings through OpenAI
+We can use Crowdin to have people supply translations, but when we don't have people doing that, we need to rely on something else. I integrated with `laravel-auto-translation` to make this possible.
+
+## Api key
+To get started, you're going to need an API key from OpenAI (or any other provider). You need to charge your account/organization with some tokens before this will all work.
+
+```env
+CHATGPT_API_KEY=sk-proj-<your key>
+CHATGPT_MODEL=gpt-4o
+TRANSLATION_DEFAULT_DRIVER=openai
+TRANSLATION_SOURCE_LANGUAGE=en_US
+```
+
+## Choosing a model
+I tried to analyse some text through various models: `gpt-4.1-nano`, `gpt-4.1-mini`, `gpt-4.1` and `gpt-4o`. Each model costs more than the one before it. But the results also improved with each model. I translated some keys to Dutch so that I can judge the translation myself, and `gpt-4o` was the clear winner. I also analysed the results with regular ChatGPT 5.1 and it agreed (there's something funny about AI analysing the work of other AIs but I digress).
+
+Costs wise, I charged my account with $10 and I managed to translate ALL of Keystone.guru into 10 languages, and not run out of credits. So spending some more money on using the best model was an easy choice. 
+
+## Translating new keys
+At the time of writing, you cannot say "just translate new keys" but I will soon add support for that in `laravel-auto-translation`. Right now, what you need to run is the following:
+
+```bash
+php artisan translate:scan --exclude-files=datatables,dungeons,npcs,spells,view_admin,validation
+```
+
+This will create a file called `lang/texts_to_translate.json`. Any subsequent requests to translate keys will now source its info from this file. Review this file before spending money on running the following command(s)
+
+```bash
+php artisan translate:ksg pt_BR openai
+```
+
+This command will look into `lang/texts_to_translate.json` and translate all keys to Portugese (Brasilian).
