@@ -93,3 +93,20 @@ php artisan translate:ksg pt_BR openai
 ```
 
 This command will look into `lang/texts_to_translate.json` and translate all keys that are not empty in Portugese (Brasilian). Any empty keys in the target language will be translated (we do not want to re-translate keys, since that's pointless, costs time and money). If you want to re-translate something, empty out the translated string.
+
+# Updating Datatables translations
+I have made two commands to help with this. The first fetches translations from the Datatables repository:
+
+```bash
+php artisan localization:dt-download
+```
+
+Note: you do have to edit the version number manually to match
+
+The second command takes the created files and applies them to our own translation files:
+
+```bash
+php artisan localization:dt-convert
+```
+
+Your datatables will now be updated.
