@@ -1,5 +1,5 @@
 # Localization overview
-All documentation for localization can be found at https://laravel.com/docs/8.x/localization.
+All documentation for localization can be found at https://laravel.com/docs/12.x/localization.
 
 One thing you should know of is the command `php artisan localization:sync en_US <target_locale>`. This command will take the translation strings of the first language and add the missing ones to the second locale. This is useful when adding translation strings. You will add them to (most likely) `en_US` and use this command to copy them over to the remaining localizations.
 
@@ -29,7 +29,7 @@ php artisan larex:write-ksg
 
 This will do the following:
 * Remove the `localization.csv` (otherwise it will complain it exists already)
-* Import the translations from the Laravel files, but exclude certain groups (currently `npcs`, `spells`, `view_admin`, these do not need to be translated)
+* Import the translations from the Laravel files, but exclude certain groups (currently `datatables`, `dungeons`, `npcs`, `spells`, `view_admin` and `validation`, these do not need to be translated)
 * Replaces the Laravel locales with locales that Crowdin understands (`de-DE` -> `de` for example)
 * Move `en` to the first column, since that is the source language (for some reason `de` is the first one, probably because alphabet)
 * Removes `zh_TW` and `ho_HO` because Crowdin doesn't recognize Taiwanese, and the Hodor language because.. well, it's just Hodor anyway 😄
